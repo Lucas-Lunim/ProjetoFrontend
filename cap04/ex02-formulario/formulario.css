@@ -1,0 +1,44 @@
+        h1{
+            color: purple;
+            text-align: right;
+            margin-bottom: 0px;
+        }
+        hr{
+            border-color: purple;
+            margin-top: 0px;
+        }
+        img{
+            float: left;
+            width: 52px;
+            padding-top: 15px;
+        }
+        form{
+            padding-top: 10px;
+        }
+        .campo{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .campo label{
+            width: 40px;
+        }
+        fieldset{
+            border: solid;
+            border-color: #FECCCB;
+            border-width: 3px;
+            outline: none;
+            box-shadow: none;
+        }
+        input{
+            background-color: #FECCCB;
+        }
+        textarea{
+            background-color: #FECCCB;
+        }
+        input,textarea,button{
+            border: 1px solid #c58f8f;
+            outline: none;
+            box-shadow: none;
+        }
